@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints
+# run outputs
+outputs/
+checkpoints/
+merged_ckpts/
+predictions/
+wandb/
+logs/
+*.log
+*.pt
+*.npy
+*.prof
+# data: only the subset parquets are tracked
+data/ttavid_v3/selector_cache/

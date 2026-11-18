@@ -1,0 +1,11 @@
+# videomme_fsel: as videomme_frames, but the N frames are picked per question by the TTAVid v3 learned
+# frame selector (fsel_utils.py; TTA_FSEL_CKPT, TTA_FSEL_MODE, TTA_NFRAMES).
+include: /mnt/lustre/work/kuehne/kqr828/WorkSpace/MMEvals/lmms-eval/lmms_eval/tasks/videomme/videomme.yaml
+task: videomme_fsel
+doc_to_visual: !function fsel_utils.videomme_doc_to_visual_fsel
+doc_to_text: !function frames_utils.videomme_doc_to_text_frames
+process_results: !function frames_utils.videomme_process_results_frames
+metric_list:
+  - metric: videomme_perception_score
+    aggregation: !function frames_utils.videomme_aggregate_results
+    higher_is_better: true

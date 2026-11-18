@@ -1,0 +1,11 @@
+# SciVideoBench, prompt from TTA_PROMPT (tta_vid/run.sh PROMPT). Video, generation_kwargs and scoring are the in-tree task's.
+include: /mnt/lustre/work/kuehne/kqr828/WorkSpace/MMEvals/lmms-eval/lmms_eval/tasks/scivideobench/scivideobench.yaml
+task: scivideobench_tta
+tag: tta_vid
+doc_to_visual: !function utils.scivideobench_doc_to_visual
+doc_to_text: !function utils.scivideobench_doc_to_text_tta
+process_results: !function utils.scivideobench_process_results_tta
+metric_list:
+  - metric: scivideobench_acc
+    aggregation: !function utils.scivideobench_aggregate_results
+    higher_is_better: true

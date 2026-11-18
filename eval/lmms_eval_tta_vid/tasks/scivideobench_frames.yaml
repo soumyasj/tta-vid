@@ -1,0 +1,10 @@
+# scivideobench_frames: TTRVid JPEG frames as interleaved images (frames_utils.py); prompt from TTA_PROMPT (default = dataset prompt).
+include: /mnt/lustre/work/kuehne/kqr828/WorkSpace/MMEvals/lmms-eval/lmms_eval/tasks/scivideobench/scivideobench.yaml
+task: scivideobench_frames
+doc_to_visual: !function frames_utils.scivideobench_doc_to_visual_frames
+doc_to_text: !function frames_utils.scivideobench_doc_to_text_frames
+process_results: !function frames_utils.scivideobench_process_results_frames
+metric_list:
+  - metric: scivideobench_acc
+    aggregation: !function frames_utils.scivideobench_aggregate_results
+    higher_is_better: true

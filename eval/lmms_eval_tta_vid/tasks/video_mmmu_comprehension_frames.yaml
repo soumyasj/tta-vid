@@ -1,0 +1,11 @@
+# video_mmmu_comprehension_frames: TTRVid JPEG frames as interleaved images (frames_utils.py); prompt from TTA_PROMPT (default = dataset prompt).
+include: /mnt/lustre/work/kuehne/kqr828/WorkSpace/MMEvals/lmms-eval/lmms_eval/tasks/videommmu/comprehension.yaml
+task: video_mmmu_comprehension_frames
+doc_to_visual: !function frames_utils.videommmu_doc_to_visual_frames
+doc_to_text: !function frames_utils.videommmu_doc_to_text_frames
+process_results: !function frames_utils.videommmu_process_results_frames
+metric_list:
+  - metric: mmmu_acc
+    aggregation: !function frames_utils.videommmu_aggregate_results
+    higher_is_better: true
+doc_to_target: !function frames_utils.videommmu_doc_to_answer

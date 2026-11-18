@@ -1,0 +1,12 @@
+# MMVU val, multiple-choice only (625), prompt taken from TTA_PROMPT (tta_vid/run.sh PROMPT).
+# Everything else (video, generation_kwargs, scoring) is the in-tree mmvu_val.
+include: /mnt/lustre/work/kuehne/kqr828/WorkSpace/MMEvals/lmms-eval/lmms_eval/tasks/mmvu/mmvu_val.yaml
+task: mmvu_val_mc_tta
+process_docs: !function utils.mmvu_mc_only
+doc_to_visual: !function utils.mmvu_doc_to_visual_val
+doc_to_text: !function utils.mmvu_doc_to_text_tta
+process_results: !function utils.mmvu_process_results_tta
+metric_list:
+  - metric: accuracy
+    aggregation: !function utils.mmvu_aggregate_results_val
+    higher_is_better: true

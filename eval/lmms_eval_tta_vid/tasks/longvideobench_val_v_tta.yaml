@@ -1,0 +1,10 @@
+# LongVideoBench val (video), prompt from TTA_PROMPT (tta_vid/run.sh PROMPT). Video, generation_kwargs and scoring are the in-tree task's.
+include: /mnt/lustre/work/kuehne/kqr828/WorkSpace/MMEvals/lmms-eval/lmms_eval/tasks/longvideobench/longvideobench_val_v.yaml
+task: longvideobench_val_v_tta
+doc_to_visual: !function utils.longvideobench_doc_to_visual_v
+doc_to_text: !function utils.longvideobench_doc_to_text_tta
+process_results: !function utils.longvideobench_process_results_tta
+metric_list:
+  - metric: lvb_acc
+    aggregation: !function utils.longvideobench_aggregate_results
+    higher_is_better: true

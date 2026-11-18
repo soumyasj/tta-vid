@@ -1,0 +1,16 @@
+# mmvu_val_mc_frames: TTRVid JPEG frames as interleaved images (frames_utils.py); prompt from TTA_PROMPT (default = dataset prompt).
+include: /mnt/lustre/work/kuehne/kqr828/WorkSpace/MMEvals/lmms-eval/lmms_eval/tasks/mmvu/mmvu_val.yaml
+task: mmvu_val_mc_frames
+doc_to_visual: !function frames_utils.mmvu_doc_to_visual_frames
+doc_to_text: !function frames_utils.mmvu_doc_to_text_frames
+process_results: !function frames_utils.mmvu_process_results_frames
+metric_list:
+  - metric: accuracy
+    aggregation: !function frames_utils.mmvu_aggregate_results_val
+    higher_is_better: true
+process_docs: !function frames_utils.mmvu_mc_only
+lmms_eval_specific_kwargs:
+  default:
+    pre_prompt: ''
+    post_prompt: ''
+    prompt: default

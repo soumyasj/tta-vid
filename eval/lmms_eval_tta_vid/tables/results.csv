@@ -1,0 +1,20 @@
+model,input,checkpoint,prompt,Perception,Comprehension,Adaptation,VideoMMMU avg,MMVU,SciVideoBench,VideoMME,LongVideoBench
+InternVL3-8B,mp4,original,official,73.00,42.33,26.00,47.11,65.44,31.30,65.81,58.27
+InternVL3-8B,mp4,TTRVid,official,73.00,41.67,24.00,46.22,65.28,31.20,65.85,58.41
+InternVL3-8B,mp4,TTRVid,eval,76.00,47.33,31.00,51.44,68.32,28.30,65.00,59.01
+InternVL3-8B,mp4,TTRVid,train,73.00,50.00,30.67,51.22,64.48,26.00,62.74,56.62
+InternVL3-8B,jpg,original,official,69.33,45.67,30.00,48.33,64.64,32.20,65.52,59.24
+InternVL3-8B,jpg,original,eval,73.00,46.67,40.33,53.33,66.40,32.80,64.81,61.63
+InternVL3-8B,jpg,original,train,73.00,52.00,45.00,56.67,65.60,27.30,61.30,58.41
+InternVL3-8B,jpg,TTRVid,official,68.33,47.33,30.33,48.67,64.96,32.10,65.15,59.54
+InternVL3-8B,jpg,TTRVid,eval,74.33,46.33,39.33,53.33,68.48,31.80,64.70,62.00
+InternVL3-8B,jpg,TTRVid,train,70.67,50.67,42.00,54.44,64.48,25.60,60.93,57.59
+Qwen2.5-VL-7B,mp4,TTRVid,official,50.00,37.67,26.67,38.11,63.68,25.90,61.30,59.24
+Qwen2.5-VL-7B,mp4,TTRVid,eval,70.00,45.67,31.67,49.11,61.44,26.50,61.22,58.19
+Qwen2.5-VL-7B,mp4,TTRVid,train,65.67,53.33,33.33,50.78,62.24,21.70,47.85,48.02
+Qwen2.5-VL-7B,jpg,original,official,51.33,45.00,33.67,43.33,60.48,26.90,61.67,57.29
+Qwen2.5-VL-7B,jpg,original,eval,70.00,45.67,40.00,51.89,61.60,26.90,61.74,59.84
+Qwen2.5-VL-7B,jpg,original,train,68.00,51.67,43.00,54.22,60.80,23.80,55.33,49.66
+Qwen2.5-VL-7B,jpg,TTRVid,official,56.33,47.00,30.00,44.44,61.28,26.00,61.59,57.67
+Qwen2.5-VL-7B,jpg,TTRVid,eval,69.67,45.00,40.67,51.78,61.76,26.90,,59.46
+Qwen2.5-VL-7B,jpg,TTRVid,train,67.00,50.67,,,61.28,,,

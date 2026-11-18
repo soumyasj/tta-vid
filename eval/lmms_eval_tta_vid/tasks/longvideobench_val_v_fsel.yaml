@@ -1,0 +1,11 @@
+# longvideobench_val_v_fsel: as longvideobench_val_v_frames, but the N frames are picked per question by the
+# TTAVid v3 learned frame selector (fsel_utils.py; TTA_FSEL_CKPT, TTA_FSEL_MODE, TTA_NFRAMES).
+include: /mnt/lustre/work/kuehne/kqr828/WorkSpace/MMEvals/lmms-eval/lmms_eval/tasks/longvideobench/longvideobench_val_v.yaml
+task: longvideobench_val_v_fsel
+doc_to_visual: !function fsel_utils.longvideobench_doc_to_visual_fsel
+doc_to_text: !function frames_utils.longvideobench_doc_to_text_frames
+process_results: !function frames_utils.longvideobench_process_results_frames
+metric_list:
+  - metric: lvb_acc
+    aggregation: !function frames_utils.longvideobench_aggregate_results
+    higher_is_better: true
